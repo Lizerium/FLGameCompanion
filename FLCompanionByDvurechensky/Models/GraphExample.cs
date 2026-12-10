@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 09 декабря 2026 12:08:57
- * Version: 1.0.501
+ * Last Updated: 10 декабря 2026 06:51:28
+ * Version: 1.0.502
  */
 
 using QuickGraph;
