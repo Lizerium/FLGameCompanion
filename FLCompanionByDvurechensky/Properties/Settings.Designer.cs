@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 13 декабря 2026 06:51:28
- * Version: 1.0.504
+ * Last Updated: 14 декабря 2026 06:51:26
+ * Version: 1.0.505
  */
 
 //------------------------------------------------------------------------------
